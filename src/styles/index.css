@@ -1,0 +1,198 @@
+@import "tailwindcss";
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+@import "@fontsource/manrope/800.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+
+@layer base {
+  :root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f6f5f0;
+    --bg-elevated: #ffffff;
+    --bg-subtle: #ecebe4;
+    --text-primary: #121614;
+    --text-secondary: #3f4642;
+    --text-muted: #5c635e;
+    --border-subtle: #e3e2da;
+    --border-strong: #c8c7bc;
+    --accent-primary: #175946;
+    --accent-primary-hover: #104234;
+    --accent-on-primary: #ffffff;
+    --accent-soft: #e7f1ed;
+    --accent-secondary: #8a6c40;
+    --accent-secondary-soft: #f4efe6;
+    --shadow-card: 0 1px 2px rgba(18, 22, 20, 0.04), 0 10px 26px -14px rgba(18, 22, 20, 0.08);
+    --shadow-card-hover: 0 4px 10px rgba(18, 22, 20, 0.06), 0 18px 38px -16px rgba(18, 22, 20, 0.14);
+    --shadow-elevated: 0 8px 20px rgba(18, 22, 20, 0.06), 0 26px 52px -18px rgba(18, 22, 20, 0.14);
+    --nav-glass: rgba(255, 255, 255, 0.9);
+  }
+
+  .dark {
+    --bg-primary: #0d100f;
+    --bg-secondary: #131816;
+    --bg-elevated: #171d1a;
+    --bg-subtle: #202824;
+    --text-primary: #f2f2ed;
+    --text-secondary: #c1c6c2;
+    --text-muted: #939a95;
+    --border-subtle: #262e2a;
+    --border-strong: #39443e;
+    --accent-primary: #44ab88;
+    --accent-primary-hover: #5ac09d;
+    --accent-on-primary: #081611;
+    --accent-soft: rgba(68, 171, 136, 0.15);
+    --accent-secondary: #c9a16b;
+    --accent-secondary-soft: rgba(201, 161, 107, 0.14);
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28), 0 12px 30px -14px rgba(0, 0, 0, 0.5);
+    --shadow-card-hover: 0 6px 16px rgba(0, 0, 0, 0.36), 0 22px 46px -16px rgba(0, 0, 0, 0.65);
+    --shadow-elevated: 0 10px 24px rgba(0, 0, 0, 0.42), 0 28px 56px -18px rgba(0, 0, 0, 0.65);
+    --nav-glass: rgba(13, 16, 15, 0.88);
+  }
+
+  html {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.65;
+    transition: background-color 240ms ease, color 240ms ease;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  ::selection {
+    background-color: var(--accent-soft);
+    color: var(--text-primary);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Repeatable viewport entrance animations — safe fallback: visible if JS is unavailable */
+.reveal {
+  transition: opacity 460ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-enabled .reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(16px);
+}
+
+.reveal-enabled .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Subtle filtered-grid entrance animation */
+@keyframes cardFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-filter-card {
+  animation: cardFadeUp 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Executive interactive elevation and pointer-safe hover */
+.interactive-card {
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    box-shadow 220ms ease,
+    background-color 220ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .interactive-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-card-hover);
+  }
+}
+
+.interactive-btn {
+  transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 200ms ease,
+    border-color 200ms ease,
+    color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .interactive-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card);
+  }
+}
+
+.interactive-btn:active {
+  transform: translateY(0) scale(0.99);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .reveal-enabled .reveal:not(.is-visible),
+  .reveal-enabled .reveal.is-visible,
+  .animate-filter-card {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+    will-change: auto !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .reveal,
+  .reveal-enabled .reveal:not(.is-visible),
+  .reveal-enabled .reveal.is-visible {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
