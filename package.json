@@ -10,8 +10,10 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
     "@fontsource/inter": "^5.2.6",
     "@fontsource/manrope": "^5.2.6",
+    "framer-motion": "^15.0.3",
     "lucide-react": "^0.511.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"

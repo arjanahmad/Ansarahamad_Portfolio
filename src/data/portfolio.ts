@@ -72,28 +72,30 @@ export const navigationItems: NavItem[] = [
 export const profileData = {
   fullName: 'Ansar Ahamad',
   wordmark: 'ANSAR AHAMAD',
+  signatureTitle: 'The Signature Experience',
   designation: 'Deputy Regional Manager',
   organization: 'AU Small Finance Bank',
   division: 'Microfinance Operations',
   currentPeriod: 'July 2025 – Present',
-  qualificationShort: 'MBA – Food & Agri Business Management',
+  qualificationShort: 'MBA — Food & Agri Business Management',
   mbaHighlight: {
     degree: 'MBA',
     specialization: 'Food & Agri Business Management',
-    institution: 'Imperial School of Agri Business (ISAB), Greater Noida',
+    institution: 'Imperial School of Agri Business',
+    institutionDetail: 'Imperial School of Agri Business (ISAB), Greater Noida',
     period: '2023–2025',
   },
   positioning: [
-    'Regional Management',
+    'Management Education',
     'Microfinance Operations',
+    'Regional Coordination',
     'Business Development',
     'Team Leadership',
-    'Banking Operations',
     'Agricultural Business Exposure',
   ],
-  heroHeadline: 'Driving Operational Excellence Through Leadership & Business Growth.',
+  heroHeadline: 'Leadership. Operations. Business Growth.',
   heroIntro:
-    "An MBA professional in Food & Agri Business Management, currently serving as Deputy Regional Manager at AU Small Finance Bank. Experience spans microfinance operations, field-team coordination, collection monitoring, customer engagement and business development.",
+    'Building operational excellence through strategic management, field leadership and business understanding.',
   availability: 'Open to field travel & regional relocation',
   regionalScope: 'Assigned Branch & Field Locations',
   resume: {
@@ -122,7 +124,7 @@ export const profileData = {
       avif: '/images/ansar-blazer-hero.avif',
       webp: '/images/ansar-blazer-hero.webp',
       fallback: '/images/ansar-blazer-hero.jpg',
-      alt: 'Ansar Ahamad seated in a formal grey blazer and black shirt, demonstrating executive composure and leadership',
+      alt: 'Ansar Ahamad seated in a formal grey blazer and black shirt with joined hands',
       width: 800,
       height: 1000,
     },
@@ -145,46 +147,46 @@ export const profileData = {
   },
   footerTagline: 'Built with purpose, driven by continuous growth.',
   affiliationDisclaimer:
-    'Personal executive portfolio representing Ansar Ahamad. Company trademarks and logos belong to their respective organizations and are shown solely to identify employment and internship history.',
+    'Independent personal portfolio representing Ansar Ahamad. Company trademarks and logos belong to their respective organizations and are shown solely to identify employment and internship history.',
 };
 
 export const aboutData = {
   eyebrow: 'Executive Profile',
-  title: 'Bridging MBA Management Acumen with Disciplined Banking Operations.',
+  title: 'Management Education Anchored in Field Execution.',
   lead:
-    'An MBA graduate in Food & Agri Business Management with professional experience in microfinance field operations and agricultural sales and marketing. Currently working as a Deputy Regional Manager at AU Small Finance Bank, coordinating branch operations, monitoring collections and business performance, guiding field teams and supporting credit-quality processes.',
+    'An MBA graduate in Food & Agri Business Management with professional experience in microfinance field operations and agricultural sales and marketing. Currently serving as Deputy Regional Manager at AU Small Finance Bank, coordinating branch operations, monitoring collections and business performance, guiding field teams and supporting credit-quality processes.',
   supporting:
-    'Combining formal management education from Imperial School of Agri Business (ISAB) and an agricultural science foundation with hands-on field execution, his work centers on reliable branch coordination, structured JLG/CGT/GRT credit governance, timely resolution of operational gaps, and transparent performance reporting.',
+    'Trained at Imperial School of Agri Business (ISAB) with an undergraduate foundation in B.Sc. Agriculture, his work combines strategic business understanding with disciplined execution across JLG, CGT, and GRT governance, customer relationship management, and branch audit support.',
   corporateFocusAreas: [
     {
       index: '01',
-      title: 'Regional Management',
-      detail: 'Coordinating branch teams and overseeing field execution across assigned microfinance locations.',
+      title: 'Management Education',
+      detail: 'MBA in Food & Agri Business Management (ISAB, 2023–2025) backed by B.Sc. Agriculture.',
     },
     {
       index: '02',
       title: 'Microfinance Operations',
-      detail: 'Managing daily collection schedules, demand tracking, FTOD follow-up, and group lending workflows.',
+      detail: 'Managing daily collection performance, demand, FTOD follow-up, and group-loan workflows.',
     },
     {
       index: '03',
-      title: 'Business Development',
-      detail: 'Monitoring business pipelines, rural market outreach, and structured customer engagement.',
+      title: 'Regional Coordination',
+      detail: 'Coordinating branch teams across assigned locations and aligning updates with reporting managers.',
     },
     {
       index: '04',
-      title: 'Team Leadership',
-      detail: 'Guiding field officers on customer visits, reporting discipline, and timely closure of pending tasks.',
+      title: 'Business Development',
+      detail: 'Monitoring business pipelines, rural outreach, and structured customer engagement.',
     },
     {
       index: '05',
-      title: 'Banking Operations',
-      detail: 'Reviewing branch-level performance, supporting branch audits, and reinforcing credit quality checks.',
+      title: 'Team Leadership',
+      detail: 'Guiding field staff on customer visits, reporting accuracy, and timely closure of pending tasks.',
     },
     {
       index: '06',
       title: 'Agricultural Business Exposure',
-      detail: 'MBA & B.Sc. Agriculture training paired with Hapur village outreach, crop trials, and bio-product promotion.',
+      detail: 'Rural demand generation across Hapur villages, farmer outreach, and crop demonstration trials.',
     },
   ],
 };
@@ -217,7 +219,7 @@ export const experienceList: ExperienceItem[] = [
     id: 'godrej-agrovet',
     role: 'Sales & Marketing Intern',
     organization: 'Godrej Agrovet Limited',
-    period: '1 April 2024 – 31 May 2024',
+    period: 'April 2024 – May 2024',
     location: 'Hapur, Uttar Pradesh',
     logo: {
       src: '/logos/godrej.svg',
@@ -225,7 +227,7 @@ export const experienceList: ExperienceItem[] = [
       lightFrame: true,
     },
     summary:
-      'Executed intensive rural outreach, crop demonstration trials, and farmer demand-generation campaigns across Hapur.',
+      'Executed intensive rural outreach, crop demonstration trials, and farmer demand-generation campaigns across Hapur (1 April 2024 – 31 May 2024).',
     responsibilities: [
       'Conducted field visits and farmer interactions across 30+ villages in Hapur.',
       'Engaged with 800+ farmers through product awareness, demonstrations and structured follow-ups.',
@@ -245,7 +247,7 @@ export const experienceList: ExperienceItem[] = [
       lightFrame: true,
     },
     verificationNote:
-      'Dates marked provisional pending verification against internship records (source CV records "1 May 2024 to 31 June 2024").',
+      'Provisional display pending verification: source CV lists "1 May 2024 to 31 June 2024" (June has 30 days and overlaps May with Godrej Agrovet).',
     summary:
       'Supported field-level agricultural outreach, farmer engagement, and demand-generation initiatives for Syngenta Bio Products.',
     responsibilities: [
@@ -308,7 +310,7 @@ export const expertiseList: ExpertiseItem[] = [
   },
   {
     id: 'mis-reporting',
-    title: 'MIS & Daily Business Performance Reporting',
+    title: 'MIS & Daily Business Reporting',
     category: 'Governance',
     description:
       'Reviewing daily branch numbers, pipeline status, and collection MIS to keep leadership informed.',
@@ -345,37 +347,31 @@ export const expertiseList: ExpertiseItem[] = [
 
 export const highlightsData = {
   eyebrow: 'Verified Field Impact',
-  title: 'Field-Proven Execution Across Agri-Business & Organizations.',
+  title: 'Measured Field Execution in Agri-Business Outreach.',
+  attribution: 'Godrej Agrovet Limited Internship · Hapur, Uttar Pradesh (1 April 2024 – 31 May 2024)',
   disclaimer:
-    'Figures below reflect verified outcomes from the Godrej Agrovet Limited internship (Hapur, April–May 2024) and overall career history, not AU Small Finance Bank portfolio metrics.',
+    'Figures above reflect verified field outcomes from the Godrej Agrovet Limited internship (Hapur, April–May 2024), not AU Small Finance Bank portfolio metrics.',
   metrics: [
     {
       id: 'villages',
       numericTarget: 30,
       suffix: '+',
       label: 'Villages Covered',
-      context: 'Field outreach across Hapur during Godrej Agrovet internship',
+      context: 'Direct rural territory visits and outreach across Hapur',
     },
     {
       id: 'farmers',
       numericTarget: 800,
       suffix: '+',
       label: 'Farmers Engaged',
-      context: 'Direct product awareness, demonstrations & structured follow-up',
+      context: 'Product awareness sessions, demonstrations & structured follow-up',
     },
     {
       id: 'trials',
       numericTarget: 30,
       suffix: '+',
-      label: 'Product Demo Trials',
+      label: 'Product Demonstration Trials',
       context: 'Gracia & Terra-Sorb field trials in sugarcane and chilli crops',
-    },
-    {
-      id: 'organizations',
-      numericTarget: 3,
-      suffix: '',
-      label: 'Organizations Served',
-      context: 'AU Small Finance Bank, Godrej Agrovet Ltd. & Syngenta India Ltd.',
     },
   ] as HighlightMetric[],
 };
@@ -384,7 +380,7 @@ export const educationList: EducationItem[] = [
   {
     id: 'mba',
     degree: 'MBA – Food & Agri Business Management',
-    institution: 'Imperial School of Agri Business (ISAB)',
+    institution: 'Imperial School of Agri Business',
     location: 'Greater Noida',
     period: '2023 – 2025',
     periodVerified: true,
@@ -393,7 +389,7 @@ export const educationList: EducationItem[] = [
   {
     id: 'bsc-ag',
     degree: 'B.Sc. Agriculture',
-    institution: 'Dr. Ram Manohar Lohia Avadh University',
+    institution: 'Dr Ram Manohar Lohia Avadh University',
     location: 'Ayodhya',
     period: '2022',
     periodVerified: true,
@@ -401,16 +397,16 @@ export const educationList: EducationItem[] = [
   {
     id: 'intermediate',
     degree: 'Intermediate',
-    institution: 'A.H. Inter College',
-    location: 'Musafirkhana, Amethi',
+    institution: 'A.H. Inter College, Musafirkhana, Amethi',
+    location: 'Amethi',
     period: '2018',
     periodVerified: true,
   },
   {
     id: 'high-school',
     degree: 'High School',
-    institution: 'Girija B Singh Inter College',
-    location: 'Achalpur, Amethi',
+    institution: 'Girija B Singh Inter College, Achalpur, Amethi',
+    location: 'Amethi',
     period: 'Year not provided in CV',
     periodVerified: false,
   },
@@ -425,7 +421,7 @@ export const certificationList: CertificationItem[] = [
   },
   {
     id: 'udemy-digital-marketing',
-    title: 'Digital Marketing Course',
+    title: 'Digital Marketing',
     issuer: 'Udemy',
     focus: 'Market communication, campaign fundamentals, and audience engagement.',
   },

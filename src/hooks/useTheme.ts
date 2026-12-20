@@ -5,19 +5,16 @@ export type ThemeMode = 'light' | 'dark';
 const THEME_STORAGE_KEY = 'ansar-portfolio-theme';
 
 function getInitialTheme(): ThemeMode {
-  if (typeof window === 'undefined') return 'light';
+  if (typeof window === 'undefined') return 'dark';
   try {
     const stored = window.localStorage.getItem(THEME_STORAGE_KEY);
-    if (stored === 'dark' || stored === 'light') {
+    if (stored === 'light' || stored === 'dark') {
       return stored;
-    }
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-      return 'dark';
     }
   } catch {
     // Ignore storage read restrictions
   }
-  return 'light';
+  return 'dark';
 }
 
 export function useTheme() {
@@ -32,22 +29,6 @@ export function useTheme() {
     }
     root.style.colorScheme = theme;
   }, [theme]);
-
-  useEffect(() => {
-    const media = window.matchMedia('(prefers-color-scheme: dark)');
-    const handleChange = (event: MediaQueryListEvent) => {
-      try {
-        const stored = window.localStorage.getItem(THEME_STORAGE_KEY);
-        if (!stored) {
-          setTheme(event.matches ? 'dark' : 'light');
-        }
-      } catch {
-        // Ignore
-      }
-    };
-    media.addEventListener('change', handleChange);
-    return () => media.removeEventListener('change', handleChange);
-  }, []);
 
   const toggleTheme = useCallback(() => {
     setTheme((prev) => {
